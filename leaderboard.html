@@ -6834,7 +6834,8 @@ const COLLECTION = "sales-entries";
    (b) per-rep activity metrics + conversion ratios
    Sources:
      sales-entries  : {rep, centre, date, points, city, citySplit, sessionType}
-     offer-centres  : {rep, centre, city, offerDate, status, sessionType, conversionDate}
+     offer-centres  : {rep, centre, city, offerDate, status, sessionType, conversionDate,
+                       points (only when sessionType "Custom"), crmId (new offers, from 4 Dec 2026)}
                       status ∈ "pending" | "ongoing" | "lost"
      daily-activity : {rep, date, counts:{TCC:{A,P,B,S,M}, NC:{...}, ...}}
    ============================================================ */
@@ -6889,8 +6890,9 @@ function buildPointEvents(sales, offers){
     }
     if(o.status==="ongoing" && o.conversionDate && o.sessionType){
       // "Custom" (and any type not in the map) has no map value — fall back to the entry's
-      // OWN stored points so a Custom conversion never silently scores 0. Sales already use
-      // stored points (buildPointEvents above), so only this offer path needed the fallback.
+      // OWN stored points. The pipeline's Convert writes points (the FULL value) in the same
+      // updateDoc as sessionType:"Custom", so a Custom conversion scores points-1 here, exactly as
+      // commission_agent._session_points does. Sales already use stored points (above).
       const full = sessionPointsFor(o);
       const remain=full-1;
       if(remain>0) ev.push({rep:o.rep,date:o.conversionDate,centre:o.centre,points:remain,
@@ -7958,11 +7960,11 @@ function ccLogForm(c){
   const today=ccTodayISO(), num=crmEsc(c.num);
   const resultOpts=[["","— pick result —"],["very_interested","Very interested"],["interested","Interested"],["interested_inhouse","Interested - In-House Solution"],["not_interested","Not interested"],["call_eoy","Call EOY"],["no_answer","No answer"],["booked_sale","Booked sale"],["booked_offer","Booked offer"],["followup_nc","Follow-up (no status change)"]]
     .map(o=>`<option value="${o[0]}">${o[1]}</option>`).join("");
-  // "Custom" is appended here, NOT added to CRM_SESSIONS — that map also feeds the offer
-  // pipeline's convert dropdown (repPipeline), where a Custom type has no points to resolve.
-  // "One Off" is appended literally for the SAME reason as Custom: CRM_SESSIONS also feeds
-  // repPipeline's offer-convert dropdown, and a One Off conversion would compute
-  // full(0.25) - 1 = -0.75 and be silently dropped. One Off is booking-only.
+  // "Custom" and "One Off" are appended here, NOT added to CRM_SESSIONS — that map has fixed points
+  // and also feeds the offer pipeline's convert dropdown (repPipeline). repPipeline appends its own
+  // "Custom" (typed points stored as offer-centres.points, read via sessionPointsFor's fallback).
+  // "One Off" stays out of offer conversion: a conversion scores full-1, so full(0.25) - 1 = -0.75
+  // would be silently dropped. One Off is booking-only.
   const sessOpts=Object.keys(CRM_SESSIONS).map(s=>`<option value="${crmEsc(s)}">${crmEsc(s)} · ${CRM_SESSIONS[s]}pt</option>`).join("")
     +`<option value="One Off">One Off · ${ONE_OFF_POINTS}pt</option>`
     +`<option value="Custom">Custom · type points</option>`;
@@ -8090,7 +8092,8 @@ async function ccLogCall(num){
       await addDoc(collection(db,"sales-entries"),{rep:ccPinRep, centre:c.name, date, points, city:CITY, citySplit:{[CITY]:points}, sessionType:session, source:"crm", state:ST.state, stateSource:ST.source});
       if(date===ccTodayISO()) ccBookedToday++;
     } else if(result==="booked_offer"){
-      await addDoc(collection(db,"offer-centres"),{rep:ccPinRep, centre:c.name, city:CITY, offerDate:date, status:"pending", sessionType:null, conversionDate:null, state:ST.state, stateSource:ST.source});
+      // crmId: the CRM centre this offer came from, so Convert can book it by id (no name matching)
+      await addDoc(collection(db,"offer-centres"),{rep:ccPinRep, centre:c.name, city:CITY, offerDate:date, status:"pending", sessionType:null, conversionDate:null, state:ST.state, stateSource:ST.source, crmId:c.id});
       if(date===ccTodayISO()) ccBookedToday++;
     }
     // refresh counter + browse list (collapses this row, updates colour + snippet)
@@ -8314,14 +8317,17 @@ function repPipeline(repName, repOffers){
   const cols={pending:[],ongoing:[],lost:[]};
   repOffers.forEach(o=>{ (cols[o.status]||cols.pending).push(o); });
   const today=new Date().toISOString().slice(0,10);
-  const sessOpts=Object.keys(CRM_SESSIONS).map(s=>`<option value="${s}">${s} · ${CRM_SESSIONS[s]}</option>`).join("");
+  // Custom: the rep types the points (stored as offer-centres.points — see the Convert save in wireRepTab).
+  // One Off stays OUT: a conversion scores full-1, so a 0.25 One Off would be silently dropped.
+  const sessOpts=Object.keys(CRM_SESSIONS).map(s=>`<option value="${s}">${s} · ${CRM_SESSIONS[s]}</option>`).join("")
+    +`<option value="Custom">Custom · type points</option>`;
   const sessBox=o=>`<div class="cc-offersessions" data-repoffer="${crmEsc(o.id)}" data-repofferc="${crmEsc(o.centre)}"></div>`;
   function card(o){
     const meta=`${o.city||"—"} · ${o.offerDate||""}`;
     if(o.status==="pending") return `<div class="crm-card pending"><div class="crm-card-name">${crmEsc(o.centre)}</div><div class="crm-card-meta">${meta}</div>
       <div class="crm-card-actions"><button class="crm-mini conv" data-conv="${o.id}">Convert</button><button class="crm-mini lost" data-lost="${o.id}">Lost</button></div>
-      <div class="crm-convert" data-convform="${o.id}"><select class="filter-select" data-convsess="${o.id}">${sessOpts}</select><input class="filter-select" type="date" data-convdate="${o.id}" value="${today}"><button class="crm-mini conv" data-convsave="${o.id}">Save</button></div>${sessBox(o)}</div>`;
-    if(o.status==="ongoing") return `<div class="crm-card ongoing"><div class="crm-card-name">${crmEsc(o.centre)}</div><div class="crm-card-meta">${meta}<br>→ ${crmEsc(o.sessionType||"")} · converted ${o.conversionDate||""}</div>${sessBox(o)}</div>`;
+      <div class="crm-convert" data-convform="${o.id}"><select class="filter-select" data-convsess="${o.id}">${sessOpts}</select><input class="filter-select" type="number" step="0.1" min="0.1" placeholder="Custom points" data-convpts="${o.id}" style="display:none"><input class="filter-select" type="date" data-convdate="${o.id}" value="${today}"><button class="crm-mini conv" data-convsave="${o.id}">Save</button><span class="crm-card-meta" data-convmsg="${o.id}"></span></div>${sessBox(o)}</div>`;
+    if(o.status==="ongoing") return `<div class="crm-card ongoing"><div class="crm-card-name">${crmEsc(o.centre)}</div><div class="crm-card-meta">${meta}<br>→ ${crmEsc(o.sessionType||"")}${o.sessionType==="Custom"&&o.points!=null?` · ${crmEsc(String(o.points))} pts`:""} · converted ${o.conversionDate||""}</div>${sessBox(o)}</div>`;
     return `<div class="crm-card lost"><div class="crm-card-name">${crmEsc(o.centre)}</div><div class="crm-card-meta">${meta} · lost</div></div>`;
   }
   const col=(t,a)=>`<div class="crm-col"><div class="crm-col-h">${t} (${a.length})</div>${a.length?a.map(card).join(""):'<div class="crm-card-meta" style="padding:8px">None</div>'}</div>`;
@@ -8362,16 +8368,70 @@ function repHistory(repName, days){
   return `<section class="panel active"><div class="panel-h">🗓️ ${crmEsc(repName)}'s logged days</div>${rows}</section>`;
 }
 
+// The sales-crm-centres doc an offer belongs to: its crmId (written at creation since 4 Dec 2026), else an
+// EXACT name match (name == o.centre), narrowed to the offer's rep when that leaves one. Returns null when
+// nothing matches OR the name is ambiguous — the caller then asks for a manual booking rather than guess.
+async function ccFindCrmIdForOffer(o){
+  if(!o) return null;
+  if(o.crmId) return o.crmId;
+  if(!o.centre) return null;
+  const snap=await getDocs(query(collection(db, ccCOLLECTION), where("name","==",o.centre)));
+  const hits=snap.docs.map(d=>({id:d.id, ...d.data()}));
+  const sameRep=hits.filter(h=>h.rep===o.rep);
+  const pool=sameRep.length ? sameRep : hits;
+  return pool.length===1 ? pool[0].id : null;
+}
+
 function wireRepTab(host, repName){
   // (manual "Log day" entry form removed — calls now auto-log via the CRM Call List)
 
   // pipeline convert / lost
   host.querySelectorAll("[data-conv]").forEach(b=>b.addEventListener("click",()=>{ const f=host.querySelector(`[data-convform="${crmSel(b.dataset.conv)}"]`); if(f) f.classList.toggle("open"); }));
+  // Custom points input follows the session choice (same pattern as the Call List's ccSyncCustomPts).
+  host.querySelectorAll("[data-convsess]").forEach(s=>s.addEventListener("change",()=>{
+    const p=host.querySelector(`[data-convpts="${crmSel(s.dataset.convsess)}"]`);
+    if(p) p.style.display = s.value==="Custom" ? "" : "none";
+  }));
   host.querySelectorAll("[data-convsave]").forEach(b=>b.addEventListener("click",async()=>{
     const id=b.dataset.convsave, sess=host.querySelector(`[data-convsess="${crmSel(id)}"]`).value, cdate=host.querySelector(`[data-convdate="${crmSel(id)}"]`).value;
-    if(!cdate) return; b.disabled=true;
-    try{ await updateDoc(doc(db,"offer-centres",id),{status:"ongoing",sessionType:sess,conversionDate:cdate}); await reloadAndRender(); }
-    catch(e){ console.error(e); b.disabled=false; }
+    const msgEl=host.querySelector(`[data-convmsg="${crmSel(id)}"]`);
+    if(!cdate){ crmMsg(msgEl,"Pick a conversion date.",true); return; }
+    // ---- Custom points: resolve + VALIDATE BEFORE ANY WRITE — the SAME rule as ccLogCall's sale flow ----
+    // sessionType and points go in ONE updateDoc, so a Custom conversion can never exist without its
+    // number. Fixed types write no points: sessionPointsFor / commission_agent._session_points resolve
+    // them from the table. "Custom" is not in either table, so both read offer-centres.points instead.
+    const patch={status:"ongoing",sessionType:sess,conversionDate:cdate};
+    if(sess==="Custom"){
+      const raw=((host.querySelector(`[data-convpts="${crmSel(id)}"]`)||{}).value||"").trim();
+      const pts=Number(raw);
+      if(raw==="" || !Number.isFinite(pts) || pts<=0){
+        crmMsg(msgEl,"Custom points must be a number greater than 0 (decimals OK).",true);
+        return;   // nothing written
+      }
+      patch.points=pts;
+    }
+    b.disabled=true; crmMsg(msgEl,"Saving…");
+    // (1) the conversion itself — the only step that can block
+    try{ await updateDoc(doc(db,"offer-centres",id),patch); }
+    catch(e){ console.error("[convert] offer write failed",e); crmMsg(msgEl,"Save failed: "+(e.message||e),true); b.disabled=false; return; }
+    // (2) book the CRM centre — NEVER blocks: the conversion above is already saved
+    let crmNote="";
+    try{
+      const o=((window.__CRM && window.__CRM.offers) || []).find(x=>x.id===id) || {};
+      const crmId=await ccFindCrmIdForOffer(o);
+      if(crmId){
+        await updateDoc(doc(db, ccCOLLECTION, crmId), {status:"booked"});   // status only, like ccOfferAccept
+        const lc=ccCENTRES.find(x=>x.id===crmId); if(lc) lc.status="booked";   // keep a loaded Call List in step
+      } else {
+        crmNote="Converted — couldn't find the CRM centre to mark booked, do it manually.";
+      }
+    }catch(e){
+      console.error("[convert] CRM booking failed (offer conversion IS saved)",e);
+      crmNote="Converted — couldn't mark the CRM centre booked ("+(e.message||e)+"), do it manually.";
+    }
+    try{ await reloadAndRender(); }catch(e){ console.error("[convert] refresh failed (conversion saved)",e); }
+    // the re-render replaces this card (it moves to Ongoing), so an inline message would vanish — alert instead
+    if(crmNote) alert(crmNote);
   }));
   host.querySelectorAll("[data-lost]").forEach(b=>b.addEventListener("click",async()=>{ b.disabled=true;
     try{ await updateDoc(doc(db,"offer-centres",b.dataset.lost),{status:"lost"}); await reloadAndRender(); }
