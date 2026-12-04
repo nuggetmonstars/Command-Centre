@@ -2464,6 +2464,7 @@ h1,h2,h3,h4,h5,.mf,
 .wm-mix-l{font-size:8.5px;font-weight:900;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;margin-right:2px;min-width:34px;}
 .wm-chip{background:#f7fafc;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:10.5px;font-weight:800;color:var(--navy);white-space:nowrap;}
 .wm-chip b{font-weight:900;}
+.wm-mix-n{font-size:10px;font-weight:800;color:var(--muted);white-space:nowrap;margin-left:2px;}
 .wm-mixes{margin-bottom:10px;}
 .wm-tbl th{font-size:8.5px;font-weight:900;text-transform:uppercase;color:var(--muted);text-align:right;padding:3px 5px;border-bottom:1px solid var(--line);}
 .wm-tbl th:first-child{text-align:left;}
@@ -5792,7 +5793,7 @@ window.__initSales = function(){
     // expected to equal the Centres tile, which counts every point event including conversions.
     // Never allowed to break the board: the baked payload has no breakdown fields (default {}), and any
     // error renders nothing here rather than throwing out of renderWMStats.
-    function mix(kind){
+    function mix(kind, centres){
       try {
         var ty = {};
         reps.forEach(function(r){
@@ -5802,7 +5803,12 @@ window.__initSales = function(){
         var order = window.WM_TYPE_ORDER || ["Weekly","Fortnightly","Offer","Custom","One Off","Unknown"];
         var chips = order.filter(function(k){ return ty[k]; })
           .map(function(k){ return '<span class="wm-chip">'+crmEsc(k)+' <b>'+ty[k]+'</b></span>'; }).join('');
-        return chips ? '<div class="wm-mixes" data-wm-mix="'+kind+'"><div class="wm-mix"><span class="wm-mix-l">Type</span>'+chips+'</div></div>' : '';
+        // Tile minus chips is exactly the period's conversions (the tile counts them, the chips do not):
+        // say so, so a 38 tile over chips summing to 33 is explained on the card itself.
+        var nSales = order.reduce(function(a,k){ return a + (ty[k]||0); }, 0);
+        var conv = (Number(centres)||0) - nSales;
+        var note = conv > 0 ? '<span class="wm-mix-n" title="Conversions add points and count in Centres, but are not new sales, so they are not broken down by type">+'+conv+' conversion'+(conv===1?'':'s')+' in Centres</span>' : '';
+        return chips ? '<div class="wm-mixes" data-wm-mix="'+kind+'"><div class="wm-mix"><span class="wm-mix-l">Type · new sales</span>'+chips+note+'</div></div>' : '';
       } catch(e){ console.error('wm-stats breakdown render failed:', e); return ''; }
     }
     function table(kind){
@@ -5821,12 +5827,12 @@ window.__initSales = function(){
       + '<div><div class="wm-title">'+(atCurrent?'This Week':'Week')+'</div><div class="wm-range">'+weekRangeLabel(selMon)+'</div></div>'
       + '<div class="wm-nav"><button class="wm-arrow" data-wmprev title="Previous week">◀</button>'
       + '<button class="wm-arrow" data-wmnext title="Next week"'+(atCurrent?' disabled':'')+'>▶</button></div>'
-      + '</div>'+tiles(wT)+mix('wk')+table('wk')+'</div>';
+      + '</div>'+tiles(wT)+mix('wk', wT.c)+table('wk')+'</div>';
     var monthCard = '<div class="wm-card"><div class="wm-h">'
       + '<div><div class="wm-title">'+(atCurrentMonth?'This Month':'Month')+'</div><div class="wm-range">'+(monthName+' '+curYear+(atCurrentMonth?' · running':''))+'</div></div>'
       + '<div class="wm-nav"><button class="wm-arrow" data-wmmprev title="Previous month"'+(selMonthIdx<=0?' disabled':'')+'>◀</button>'
       + '<button class="wm-arrow" data-wmmnext title="Next month"'+(atCurrentMonth?' disabled':'')+'>▶</button></div>'
-      + '</div>'+tiles(mT)+mix('mo')+table('mo')+'</div>';
+      + '</div>'+tiles(mT)+mix('mo', mT.c)+table('mo')+'</div>';
     host.innerHTML = weekCard + monthCard;
     var pv = host.querySelector('[data-wmprev]'), nx = host.querySelector('[data-wmnext]');
     if (pv) pv.onclick = function(){ wmOffset -= 1; renderWMStats(); };   // older week -> re-read buckets for new selMon
