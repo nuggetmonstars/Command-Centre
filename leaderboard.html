@@ -1290,6 +1290,7 @@ body::before {
 }
 .ledger-tag.accepted { background: rgba(156,39,176,0.11); color: var(--purple); }
 .ledger-tag.offer    { background: #edf2f7; color: var(--muted); }
+.ledger-tag.upsell   { background: rgba(46,160,67,0.13); color: var(--green); }
 .ledger-section-hdr { padding: 10px 14px; font-size: 10px; font-weight: 900; letter-spacing: 0.6px; text-transform: uppercase; }
 .ledger-section-hdr.earned { background: linear-gradient(90deg, rgba(255,215,0,0.25), rgba(255,215,0,0.08)); color: #7b341e; border-bottom: 1px solid var(--line); }
 .ledger-section-hdr.pending { background: #f7fafc; color: var(--muted); border-bottom: 1px solid var(--line); border-top: 1px solid var(--line); }
@@ -5800,12 +5801,14 @@ window.__initSales = function(){
           var t = kind==='wk' ? ((r.weeklyType || {})[selMon] || {}) : ((r.monthlyType || [])[selMonthIdx] || {});
           Object.keys(t).forEach(function(k){ ty[k] = (ty[k]||0) + (Number(t[k])||0); });
         });
-        var order = window.WM_TYPE_ORDER || ["Weekly","Fortnightly","Offer","Custom","One Off","Unknown"];
+        var order = window.WM_TYPE_ORDER || ["Weekly","Fortnightly","Offer","Custom","One Off","Upsell","Unknown"];
         var chips = order.filter(function(k){ return ty[k]; })
           .map(function(k){ return '<span class="wm-chip">'+crmEsc(k)+' <b>'+ty[k]+'</b></span>'; }).join('');
         // Tile minus chips is exactly the period's conversions (the tile counts them, the chips do not):
         // say so, so a 38 tile over chips summing to 33 is explained on the card itself.
-        var nSales = order.reduce(function(a,k){ return a + (ty[k]||0); }, 0);
+        // Upsell has its own chip but is NOT in the Centres tile, so it is left out of this sum
+        // (otherwise every upsell would shrink the conversions figure by one).
+        var nSales = order.reduce(function(a,k){ return k==="Upsell" ? a : a + (ty[k]||0); }, 0);
         var conv = (Number(centres)||0) - nSales;
         var note = conv > 0 ? '<span class="wm-mix-n" title="Conversions add points and count in Centres, but are not new sales, so they are not broken down by type">+'+conv+' conversion'+(conv===1?'':'s')+' in Centres</span>' : '';
         return chips ? '<div class="wm-mixes" data-wm-mix="'+kind+'"><div class="wm-mix"><span class="wm-mix-l">Type · new sales</span>'+chips+note+'</div></div>' : '';
@@ -6174,11 +6177,14 @@ window.__initSales = function(){
     conversion: { cls:'accepted', text:'OFFER ACCEPTED',
       title:'Acceptance of an earlier offer \u2014 points only. The sale was already counted when the offer was made.' },
     offer: { cls:'offer', text:'OFFER',
-      title:'Offer made \u2014 counts as a sale.' }
+      title:'Offer made \u2014 counts as a sale.' },
+    upsell: { cls:'upsell', text:'UPSELL',
+      title:'Existing centre added sessions \u2014 points (commissionable), not a new sale or a new centre.' }
   };
   function ledgerTagSpec(kind){
     if (kind === 'conversion') return LEDGER_TAGS.conversion;
     if (kind === 'offer')      return LEDGER_TAGS.offer;
+    if (kind === 'upsell')     return LEDGER_TAGS.upsell;
     return null;                                   /* sale, or no kind at all */
   }
   function ledgerTagEl(kind){
@@ -6879,7 +6885,7 @@ function buildPointEvents(sales, offers){
   sales.forEach(s=>{
     if(!s.date) return;
     ev.push({rep:s.rep,date:s.date,centre:s.centre,points:Number(s.points)||0,id:s.id,created:s.createdAt||null,
-             city:s.city||pickCity(s.citySplit),kind:"sale",source:s.source||"crm",
+             city:s.city||pickCity(s.citySplit),kind:(s.entryType==="upsell"?"upsell":"sale"),source:s.source||"crm",
              sessionType:s.sessionType||null,     // needed to split One Offs out of the sale count
              state:s.state||null});               // weekly/monthly state breakdown (wmStateKey)
   });
@@ -6943,11 +6949,12 @@ window.crmEsc         = window.crmEsc || crmEsc;
 // ---- Weekly/monthly composition: what KIND of sale, and in which STATE (counts distinct sales) ----
 const WM_TYPE_GROUP={"1hr+ weekly":"Weekly","40min weekly":"Weekly","1hr+ fortnightly":"Fortnightly",
   "40min fortnightly":"Fortnightly","Offer":"Offer","Custom":"Custom","One Off":"One Off"};
-const WM_TYPE_ORDER=["Weekly","Fortnightly","Offer","Custom","One Off","Unknown"];
+const WM_TYPE_ORDER=["Weekly","Fortnightly","Offer","Custom","One Off","Upsell","Unknown"];
 const WM_STATES=["VIC","NSW","QLD","SA","WA","TAS"];          // anything else (null, ACT, NT) -> "Other"
 const WM_STATE_ORDER=WM_STATES.concat(["Other"]);
 function wmTypeKey(e){                                         // an offer event is an Offer whatever its type
   if(e.kind==="offer") return "Offer";
+  if(e.kind==="upsell") return "Upsell";                       // upsell: own chip, not a sale type
   return WM_TYPE_GROUP[e.sessionType]||"Unknown";               // null/"" (seed rows) -> Unknown
 }
 function wmStateKey(st){ return WM_STATES.indexOf(st)>=0 ? st : "Other"; }
@@ -6972,8 +6979,10 @@ function buildEverything(sales, offers, activity, asOf, settings){
     const d=new Date(e.date+"T00:00:00"); if(isNaN(d)) return;
     r.events.push(e); r.monthly[d.getMonth()]+=e.points;
     { const wk=weekMondaySyd(e.date);                 // week buckets: points + centres-sold count
-      if(wk){ r.weekly[wk]=(r.weekly[wk]||0)+e.points; r.weeklyCentres[wk]=(r.weeklyCentres[wk]||0)+1; }
-      r.monthlyCentres[d.getMonth()]+=1;
+      // An upsell (existing centre adds sessions) adds points but is NOT a new centre: no Centres +1.
+      const newCentre = e.kind!=="upsell";
+      if(wk){ r.weekly[wk]=(r.weekly[wk]||0)+e.points; if(newCentre) r.weeklyCentres[wk]=(r.weeklyCentres[wk]||0)+1; }
+      if(newCentre) r.monthlyCentres[d.getMonth()]+=1;
       // Type/state composition counts DISTINCT sales: a conversion adds the rest of an offer's points
       // but is not a second sale (the offer was counted when it happened). Informational only: the
       // Centres tile above counts every point event, conversions included, so the two need not match.
@@ -7958,7 +7967,7 @@ function ccRenderCounter(){
 }
 function ccLogForm(c){
   const today=ccTodayISO(), num=crmEsc(c.num);
-  const resultOpts=[["","— pick result —"],["very_interested","Very interested"],["interested","Interested"],["interested_inhouse","Interested - In-House Solution"],["not_interested","Not interested"],["call_eoy","Call EOY"],["no_answer","No answer"],["booked_sale","Booked sale"],["booked_offer","Booked offer"],["followup_nc","Follow-up (no status change)"]]
+  const resultOpts=[["","— pick result —"],["very_interested","Very interested"],["interested","Interested"],["interested_inhouse","Interested - In-House Solution"],["not_interested","Not interested"],["call_eoy","Call EOY"],["no_answer","No answer"],["booked_sale","Booked sale"],["booked_offer","Booked offer"],["upsell","Upsell (existing centre adds sessions)"],["followup_nc","Follow-up (no status change)"]]
     .map(o=>`<option value="${o[0]}">${o[1]}</option>`).join("");
   // "Custom" and "One Off" are appended here, NOT added to CRM_SESSIONS — that map has fixed points
   // and also feeds the offer pipeline's convert dropdown (repPipeline). repPipeline appends its own
@@ -7990,12 +7999,12 @@ function ccOnResultChange(sel){
   if(val==="call_eoy" && cb && !cb.value){ cb.value=(new Date().getFullYear())+"-12-15"; }   // auto callback = 15 Dec
   ccCallbackDayLoad(num);   // refresh day-load indicator if the date changed programmatically
   const sw=row.querySelector(`[data-logsessionwrap="${num}"]`);
-  if(sw) sw.style.display = val==="booked_sale" ? "" : "none";
+  if(sw) sw.style.display = (val==="booked_sale"||val==="upsell") ? "" : "none";
   ccSyncCustomPts(num);            // Custom points field follows the session choice
   // State picker: only for a booking on a centre whose state can't be resolved (SA/WA / blank, no address)
   const stw=row.querySelector(`[data-logstatewrap="${num}"]`);
   const c=ccCENTRES.find(x=>String(x.num)===String(num));
-  if(stw) stw.style.display = ((val==="booked_sale"||val==="booked_offer") && c && !ccResolveState(c).state) ? "" : "none";
+  if(stw) stw.style.display = ((val==="booked_sale"||val==="booked_offer"||val==="upsell") && c && !ccResolveState(c).state) ? "" : "none";
 }
 // Show the Custom points input only when result=booked_sale AND session=Custom.
 function ccSyncCustomPts(num){
@@ -8029,10 +8038,15 @@ async function ccLogCall(num){
       return;   // nothing written
     }
   }
+  // ---- Upsell: only the 4 fixed session types (the ADDED sessions) — validated BEFORE ANY WRITE ----
+  if(result==="upsell" && !Object.prototype.hasOwnProperty.call(CRM_SESSIONS, sessionSel)){
+    if(msg){ msg.style.color="var(--red)"; msg.textContent="Upsell needs one of the 4 session types (not One Off or Custom)."; }
+    return;   // nothing written
+  }
   // ---- True state: resolve, and for a BOOKING require a pick BEFORE ANY WRITE ----
   // Clear CRM state (or one derivable from the centre's address) resolves silently. A booking on
   // an "SA/WA" / blank centre is blocked until the rep picks the real state (stateSource "manual").
-  const BOOKING = result==="booked_sale" || result==="booked_offer";
+  const BOOKING = result==="booked_sale" || result==="booked_offer" || result==="upsell";   // upsell needs a true state too (sales-entries row)
   let ST=ccResolveState(c);
   if(BOOKING && !ST.state){
     const picked=String((q(`[data-logstate="${num}"]`)||{}).value||"").toUpperCase().trim();
@@ -8049,7 +8063,8 @@ async function ccLogCall(num){
   if(msg){ msg.style.color="var(--muted)"; msg.textContent="Saving…"; }
   try{
     // (a) centre doc
-    const entry={date, text:desc, result, source:"crm"};
+    const UPSELL = result==="upsell";
+    const entry={date, text:(UPSELL ? "Upsell +"+sessionSel+(desc?" — "+desc:"") : desc), result, source:"crm"};
     const history=Array.isArray(c.history)?c.history.slice():[]; history.push(entry);
     const STATUSMAP={very_interested:"very_interested",interested:"interested",interested_inhouse:"interested_inhouse",not_interested:"not_interested",call_eoy:"call_eoy",no_answer:"no_answer",booked_sale:"booked",booked_offer:"offer"};   // offer = purple (pending); booked = green (confirmed sale only)
     const patch={history, status:STATUSMAP[result]||c.status, crmCallCount:(c.crmCallCount||0)+1, lastResult:result};
@@ -8065,9 +8080,10 @@ async function ccLogCall(num){
     let did=null, counts={};
     snap.forEach(d=>{ const x=d.data()||{}; if(x.date===date){ did=d.id; counts=x.counts||{}; } });
     const bump=cat=>{ counts[cat]=counts[cat]||{}; counts[cat][CITY]=(counts[cat][CITY]||0)+1; };
-    bump(NEWCALL?"NC":"FUC");
+    bump((NEWCALL && !UPSELL)?"NC":"FUC");   // an upsell is always a follow-up call (FUC -> TCC), no outcome bucket
     let bucket=null;
-    if(NEWCALL){
+    if(UPSELL){ /* no bucket */ }
+    else if(NEWCALL){
       if(result==="very_interested"||result==="interested") bucket="NC-In";
       else if(result==="not_interested") bucket="NC-N In";
       else if(result==="no_answer") bucket="NC-NA";
@@ -8091,6 +8107,11 @@ async function ccLogCall(num){
                    : (CRM_SESSIONS[session]||0);
       await addDoc(collection(db,"sales-entries"),{rep:ccPinRep, centre:c.name, date, points, city:CITY, citySplit:{[CITY]:points}, sessionType:session, source:"crm", state:ST.state, stateSource:ST.source});
       if(date===ccTodayISO()) ccBookedToday++;
+    } else if(UPSELL){
+      // Upsell: the ADDED sessions' points. Not a new sale, not a new centre (kind "upsell" in the engine),
+      // status untouched (STATUSMAP has no "upsell"), no ccBookedToday bump. crmId ties it to this CRM centre.
+      const points = CRM_SESSIONS[sessionSel];
+      await addDoc(collection(db,"sales-entries"),{rep:ccPinRep, centre:c.name, date, points, city:CITY, citySplit:{[CITY]:points}, sessionType:sessionSel, source:"crm", state:ST.state, stateSource:ST.source, entryType:"upsell", crmId:c.id});
     } else if(result==="booked_offer"){
       // crmId: the CRM centre this offer came from, so Convert can book it by id (no name matching)
       await addDoc(collection(db,"offer-centres"),{rep:ccPinRep, centre:c.name, city:CITY, offerDate:date, status:"pending", sessionType:null, conversionDate:null, state:ST.state, stateSource:ST.source, crmId:c.id});
