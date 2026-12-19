@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T01:38:24Z",
+ "generated": "2026-12-19T04:54:58Z",
  "windowDays": 365,
- "windowStart": "2025-12-18T01:38:24Z",
+ "windowStart": "2025-12-19T04:54:58Z",
  "orgId": "6790322299197b9b6809ecd3",
  "requestsUsed": 27,
  "channels": {
@@ -10,69 +10,69 @@
    "service": "instagram",
    "name": "minimonstars",
    "disconnected": false,
-   "postCount": 461,
+   "postCount": 463,
    "metrics": {
-    "reactions": {
-     "seen": 457,
-     "nonzero": 271,
-     "max": 65,
-     "avg": 2.98,
+    "views": {
+     "seen": 459,
+     "nonzero": 342,
+     "max": 2795,
+     "avg": 193.03,
+     "confidence": "high"
+    },
+    "reach": {
+     "seen": 459,
+     "nonzero": 459,
+     "max": 2196,
+     "avg": 149.1,
      "confidence": "high"
     },
     "comments": {
-     "seen": 457,
+     "seen": 459,
      "nonzero": 35,
      "max": 4,
      "avg": 0.14,
      "confidence": "unreliable"
     },
     "engagementRate": {
-     "seen": 457,
-     "nonzero": 274,
-     "max": 38.89,
-     "avg": 1.85,
+     "seen": 459,
+     "nonzero": 276,
+     "max": 14.47,
+     "avg": 1.8,
      "confidence": "high"
     },
-    "views": {
-     "seen": 457,
-     "nonzero": 341,
-     "max": 2795,
-     "avg": 192.67,
+    "reactions": {
+     "seen": 459,
+     "nonzero": 273,
+     "max": 65,
+     "avg": 3.0,
      "confidence": "high"
     },
     "shares": {
-     "seen": 305,
-     "nonzero": 59,
+     "seen": 306,
+     "nonzero": 60,
      "max": 12,
-     "avg": 0.4,
+     "avg": 0.42,
      "confidence": "low"
     },
     "saves": {
-     "seen": 305,
+     "seen": 306,
      "nonzero": 40,
      "max": 7,
      "avg": 0.19,
      "confidence": "low"
     },
     "totalTimeWatched": {
-     "seen": 164,
-     "nonzero": 136,
+     "seen": 165,
+     "nonzero": 137,
      "max": 482.92,
-     "avg": 33.56,
+     "avg": 33.68,
      "confidence": "high"
     },
     "averageTimeWatched": {
-     "seen": 164,
-     "nonzero": 136,
+     "seen": 165,
+     "nonzero": 137,
      "max": 30.39,
      "avg": 6.25,
-     "confidence": "high"
-    },
-    "reach": {
-     "seen": 457,
-     "nonzero": 457,
-     "max": 2196,
-     "avg": 148.81,
      "confidence": "high"
     },
     "follows": {
@@ -89,69 +89,69 @@
    "service": "instagram",
    "name": "minimonstarsapp",
    "disconnected": false,
-   "postCount": 232,
+   "postCount": 233,
    "metrics": {
     "reactions": {
-     "seen": 222,
-     "nonzero": 163,
+     "seen": 223,
+     "nonzero": 164,
      "max": 11,
      "avg": 1.88,
      "confidence": "high"
     },
     "comments": {
-     "seen": 222,
+     "seen": 223,
      "nonzero": 10,
      "max": 2,
      "avg": 0.06,
      "confidence": "unreliable"
     },
     "engagementRate": {
-     "seen": 222,
-     "nonzero": 166,
+     "seen": 223,
+     "nonzero": 167,
      "max": 30,
      "avg": 5.74,
      "confidence": "high"
     },
     "views": {
-     "seen": 222,
-     "nonzero": 221,
+     "seen": 223,
+     "nonzero": 222,
      "max": 703,
-     "avg": 74.68,
+     "avg": 74.67,
      "confidence": "high"
     },
     "shares": {
-     "seen": 179,
+     "seen": 180,
      "nonzero": 38,
      "max": 5,
      "avg": 0.32,
      "confidence": "low"
     },
     "saves": {
-     "seen": 179,
+     "seen": 180,
      "nonzero": 4,
      "max": 1,
      "avg": 0.02,
      "confidence": "unreliable"
     },
     "totalTimeWatched": {
-     "seen": 110,
-     "nonzero": 110,
+     "seen": 111,
+     "nonzero": 111,
      "max": 81.91,
-     "avg": 10.03,
+     "avg": 9.98,
      "confidence": "high"
     },
     "averageTimeWatched": {
-     "seen": 110,
-     "nonzero": 110,
+     "seen": 111,
+     "nonzero": 111,
      "max": 14.39,
      "avg": 5.92,
      "confidence": "high"
     },
     "reach": {
-     "seen": 222,
-     "nonzero": 221,
+     "seen": 223,
+     "nonzero": 222,
      "max": 521,
-     "avg": 55.64,
+     "avg": 55.67,
      "confidence": "high"
     },
     "follows": {
@@ -168,55 +168,55 @@
    "service": "facebook",
    "name": "Mini Monstars",
    "disconnected": false,
-   "postCount": 269,
+   "postCount": 272,
    "metrics": {
-    "reactions": {
-     "seen": 269,
-     "nonzero": 169,
-     "max": 11,
-     "avg": 1.13,
-     "confidence": "high"
+    "reach": {
+     "seen": 272,
+     "nonzero": 77,
+     "max": 441,
+     "avg": 47.02,
+     "confidence": "low"
     },
     "comments": {
-     "seen": 269,
-     "nonzero": 2,
+     "seen": 272,
+     "nonzero": 3,
      "max": 1,
      "avg": 0.01,
      "confidence": "unreliable"
     },
-    "engagementRate": {
-     "seen": 259,
-     "nonzero": 211,
-     "max": 16.42,
-     "avg": 2.48,
+    "reactions": {
+     "seen": 272,
+     "nonzero": 172,
+     "max": 11,
+     "avg": 1.15,
      "confidence": "high"
-    },
-    "impressions": {
-     "seen": 259,
-     "nonzero": 250,
-     "max": 1001,
-     "avg": 174.55,
-     "confidence": "high"
-    },
-    "reach": {
-     "seen": 269,
-     "nonzero": 76,
-     "max": 433,
-     "avg": 45.42,
-     "confidence": "low"
     },
     "shares": {
-     "seen": 269,
+     "seen": 272,
      "nonzero": 16,
      "max": 2,
      "avg": 0.07,
      "confidence": "unreliable"
     },
+    "engagementRate": {
+     "seen": 261,
+     "nonzero": 212,
+     "max": 16.42,
+     "avg": 2.47,
+     "confidence": "high"
+    },
+    "impressions": {
+     "seen": 261,
+     "nonzero": 251,
+     "max": 1001,
+     "avg": 175.92,
+     "confidence": "high"
+    },
     "clicks": {
-     "seen": 259,
-     "nonzero": 174,
+     "seen": 261,
+     "nonzero": 176,
      "max": 111,
-     "avg": 2.76,
+     "avg": 2.75,
      "confidence": "high"
     }
    }
@@ -226,34 +226,34 @@
    "service": "youtube",
    "name": "Mini Monstars",
    "disconnected": false,
-   "postCount": 118,
+   "postCount": 119,
    "metrics": {
     "reactions": {
-     "seen": 118,
+     "seen": 119,
      "nonzero": 55,
      "max": 107,
-     "avg": 2.1,
+     "avg": 2.08,
      "confidence": "low"
     },
     "comments": {
-     "seen": 118,
+     "seen": 119,
      "nonzero": 4,
      "max": 2,
      "avg": 0.04,
      "confidence": "unreliable"
     },
     "engagementRate": {
-     "seen": 118,
+     "seen": 119,
      "nonzero": 36,
      "max": 11.11,
      "avg": 0.45,
      "confidence": "low"
     },
     "views": {
-     "seen": 118,
+     "seen": 119,
      "nonzero": 117,
      "max": 22859,
-     "avg": 531.36,
+     "avg": 526.89,
      "confidence": "high"
     }
    }
@@ -290,7 +290,7 @@
      "seen": 95,
      "nonzero": 85,
      "max": 1234,
-     "avg": 186.85,
+     "avg": 186.91,
      "confidence": "high"
     }
    }
@@ -378,6 +378,191 @@
  },
  "posts": [
   {
+   "id": "6b250e1d231e9357a11e6481",
+   "channelId": "6790325fa31978b79cd370a6",
+   "channel": "Mini Monstars",
+   "service": "youtube",
+   "format": "post",
+   "via": "network",
+   "sentAt": "2026-12-18T09:12:54.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 9,
+   "text": "TIME TO STRETCH!\n\nDo you like Danny Go and The Wiggles?\nYOU WILL LOVE THIS VIDEO!\n\n\ud83d\udc69\u200d\ud83c\udfeb Perfect for:\nEarly childhood music teachers & educators\nParents looking for fun music movement videos\nKids aged 1-6 learning rhythm through play\n\n\ud83d\udc9b Don\u2019t forget to LIKE \ud83d\udc4d, SUBSCRIBE \ud83d\udd14, and COMM",
+   "link": "https://www.youtube.com/watch?v=4JOLuh3QWAo",
+   "thumb": "https://i.ytimg.com/vi/4JOLuh3QWAo/hqdefault.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-18T21:13:47.721Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  {
+   "id": "6b24c3bc21074fa3e5872a51",
+   "channelId": "67997c68a31978b79c616ae4",
+   "channel": "Mini Monstars",
+   "service": "facebook",
+   "format": "story",
+   "via": "network",
+   "sentAt": "2026-12-18T04:15:47.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 4,
+   "text": "",
+   "link": "https://facebook.com/stories/342332687145003/UzpfSVNDOjE4ODU5NTIwMDI3MjA3MDM=/?view_single=1",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b24c3bc21074fa3e5872a51_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-19T04:05:47.786Z",
+   "metrics": {
+    "reach": 0,
+    "comments": 0,
+    "reactions": 1,
+    "shares": 0
+   }
+  },
+  {
+   "id": "6b24b3b1f5ddf5db55c74d9d",
+   "channelId": "67997c68a31978b79c616ae4",
+   "channel": "Mini Monstars",
+   "service": "facebook",
+   "format": "post",
+   "via": "network",
+   "sentAt": "2026-12-18T04:15:47.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 4,
+   "text": "",
+   "link": "https://www.facebook.com/1416893109688950/videos/1857436772353309",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b24b3b1f5ddf5db55c74d9d_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-18T21:30:20.374Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   }
+  },
+  {
+   "id": "6b24e08d194f1232a1d43cc7",
+   "channelId": "67903bd2a31978b79c3f7cb5",
+   "channel": "minimonstars",
+   "service": "instagram",
+   "format": "story",
+   "via": "network",
+   "sentAt": "2026-12-18T04:14:55.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 4,
+   "text": "\ud83c\udf84\u2728\ud83e\udd36",
+   "link": "https://www.instagram.com/stories/minimonstars/4054610810579078633",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b24e08d194f1232a1d43cc7_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-19T04:04:56.448Z",
+   "metrics": {
+    "views": 69,
+    "reach": 52,
+    "comments": 0,
+    "engagementRate": 1.92,
+    "reactions": 1
+   }
+  },
+  {
+   "id": "6b24b34ecb2e58088508a72c",
+   "channelId": "67997c68a31978b79c616ae4",
+   "channel": "Mini Monstars",
+   "service": "facebook",
+   "format": "post",
+   "via": "network",
+   "sentAt": "2026-12-18T04:13:53.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 4,
+   "text": "Merry Christmas \ud83c\udf84\u2728 from our Monstars family to yours ! \n\nWe truly appreciate all of the support in 2026 and look forward to an even bigger year filled of fun, movement and more children learning through play in 2027! \n\n#earlychildhood #christmasmessage #thankyou #coaching #kidsfi",
+   "link": "https://www.facebook.com/reel/27616096184754413/",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b24b34ecb2e58088508a72c_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 3.6,
+    "impressions": 139,
+    "reach": 128,
+    "shares": 0,
+    "clicks": 2
+   }
+  },
+  {
+   "id": "6b25c60a6ef9bc4dda3fa597",
+   "channelId": "67903bd2a31978b79c3f7cb5",
+   "channel": "minimonstars",
+   "service": "instagram",
+   "format": "reel",
+   "via": "network",
+   "sentAt": "2026-12-18T04:13:49.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 4,
+   "text": "Merry Christmas \ud83c\udf84\u2728 from our Monstars family to yours ! \n\nWe truly appreciate all of the support in 2026 and look forward to an even bigger year filled of fun, movement and more children learning through play in 2027! \n\n#earlychildhood #christmasmessage #thankyou #coaching #kidsfi",
+   "link": "https://www.instagram.com/reel/DhE3NJehgam/",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b25c60a6ef9bc4dda3fa597_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-18T23:47:22.696Z",
+   "metrics": {
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 4.95,
+    "views": 336,
+    "shares": 4,
+    "saves": 0,
+    "totalTimeWatched": 40.16,
+    "averageTimeWatched": 9.88,
+    "reach": 222
+   }
+  },
+  {
+   "id": "6b24a88c9603746b0a11ca3c",
+   "channelId": "6a6838cc4b2d03035f54093e",
+   "channel": "minimonstarsapp",
+   "service": "instagram",
+   "format": "reel",
+   "via": "network",
+   "sentAt": "2026-12-18T02:00:05.000Z",
+   "sentDate": "2026-12-18",
+   "weekday": "Fri",
+   "hourUTC": 2,
+   "text": "We\u2019re unwrapping something special this weekend! Get ready to stretch, move and have some Christmas fun with Mini Monstars.\n\n#MiniMonstars #ChristmasStretch #KidsFitness #ActiveKids #LearningThroughPlay",
+   "link": "https://www.instagram.com/reel/DhEobWXNQBY/",
+   "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b24a88c9603746b0a11ca3c_thumbnail.jpg",
+   "author": null,
+   "tags": [],
+   "metricsUpdatedAt": "2026-12-19T03:29:29.892Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 5,
+    "views": 64,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 4.37,
+    "averageTimeWatched": 6.4,
+    "reach": 40
+   }
+  },
+  {
    "id": "6b244c88a8458fa3e054493a",
    "channelId": "67997c68a31978b79c616ae4",
    "channel": "Mini Monstars",
@@ -393,15 +578,15 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b244c88a8458fa3e054493a_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 2.13,
-    "impressions": 47,
-    "reach": 40,
+    "reactions": 5,
+    "comments": 1,
+    "engagementRate": 3.13,
+    "impressions": 256,
+    "reach": 214,
     "shares": 0,
-    "clicks": 0
+    "clicks": 2
    }
   },
   {
@@ -420,17 +605,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b246c1669bc0d8ece1d7063_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.394Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.688Z",
    "metrics": {
-    "reactions": 6,
-    "comments": 1,
-    "engagementRate": 38.89,
-    "views": 51,
+    "reactions": 9,
+    "comments": 2,
+    "engagementRate": 14.47,
+    "views": 127,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 2.81,
-    "averageTimeWatched": 9.38,
-    "reach": 18
+    "totalTimeWatched": 7.67,
+    "averageTimeWatched": 6.97,
+    "reach": 76
    }
   },
   {
@@ -449,17 +634,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b235704c8d68207afc6292c_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.907Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 3.13,
-    "views": 76,
+    "engagementRate": 2.47,
+    "views": 83,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 3.75,
-    "averageTimeWatched": 4.32,
-    "reach": 64
+    "totalTimeWatched": 4.12,
+    "averageTimeWatched": 4.26,
+    "reach": 81
    }
   },
   {
@@ -478,10 +663,10 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b2349ab97c6bdfeeafd60c2_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T01:34:16.507Z",
+   "metricsUpdatedAt": "2026-12-18T02:44:26.000Z",
    "metrics": {
-    "views": 58,
-    "reach": 50,
+    "views": 0,
+    "reach": 52,
     "comments": 0,
     "engagementRate": 0,
     "reactions": 0
@@ -604,7 +789,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b2205772a63b80db8791c90_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.888Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -734,13 +919,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b20baa7ddd7a693ae58f27e_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 5.11,
-    "impressions": 176,
-    "reach": 160,
+    "engagementRate": 4.78,
+    "impressions": 209,
+    "reach": 188,
     "shares": 0,
     "clicks": 9
    }
@@ -761,17 +946,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b20cea20b62b99365b18157_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.408Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.698Z",
    "metrics": {
-    "reactions": 12,
+    "reactions": 13,
     "comments": 2,
-    "engagementRate": 4.98,
-    "views": 467,
+    "engagementRate": 4.96,
+    "views": 492,
     "shares": 2,
     "saves": 0,
-    "totalTimeWatched": 65.26,
-    "averageTimeWatched": 11.16,
-    "reach": 321
+    "totalTimeWatched": 69.08,
+    "averageTimeWatched": 11.11,
+    "reach": 343
    }
   },
   {
@@ -790,7 +975,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b20b3f452a035e98f70cdcd_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.883Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -798,7 +983,7 @@
     "views": 152,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 13.18,
+    "totalTimeWatched": 13.27,
     "averageTimeWatched": 5.61,
     "reach": 132
    }
@@ -819,13 +1004,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b2094d9ef2966b255dd9288_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 2.01,
-    "impressions": 298,
-    "reach": 257,
+    "engagementRate": 1.8,
+    "impressions": 334,
+    "reach": 283,
     "shares": 0,
     "clicks": 3
    }
@@ -846,17 +1031,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b21d16c60f370b3f38437b2_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.422Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.699Z",
    "metrics": {
     "reactions": 10,
     "comments": 0,
-    "engagementRate": 2.31,
-    "views": 592,
+    "engagementRate": 2.25,
+    "views": 601,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 47.32,
-    "averageTimeWatched": 6.07,
-    "reach": 476
+    "totalTimeWatched": 47.95,
+    "averageTimeWatched": 6.04,
+    "reach": 488
    }
   },
   {
@@ -976,13 +1161,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b1b31f25b75f15456dbb456_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 4.74,
-    "impressions": 253,
-    "reach": 154,
+    "engagementRate": 4.11,
+    "impressions": 292,
+    "reach": 180,
     "shares": 0,
     "clicks": 12
    }
@@ -1003,16 +1188,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b1b39ba1da26439abd87898_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.424Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.656Z",
    "metrics": {
     "reactions": 33,
     "comments": 2,
-    "engagementRate": 10.55,
-    "views": 876,
+    "engagementRate": 10.32,
+    "views": 906,
     "shares": 12,
     "saves": 0,
     "follows": 1,
-    "reach": 455
+    "reach": 465
    }
   },
   {
@@ -1031,17 +1216,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b1a1c39aeb9fbb07cb5ec0b_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.857Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.87,
-    "views": 293,
+    "engagementRate": 0.85,
+    "views": 296,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 17.49,
-    "averageTimeWatched": 4.62,
-    "reach": 231
+    "totalTimeWatched": 17.63,
+    "averageTimeWatched": 4.6,
+    "reach": 235
    }
   },
   {
@@ -1060,13 +1245,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b1a0173ed41ee39ba9c42d0_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.61,
-    "impressions": 249,
-    "reach": 124,
+    "engagementRate": 1.4,
+    "impressions": 286,
+    "reach": 146,
     "shares": 0,
     "clicks": 3
    }
@@ -1087,17 +1272,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b1b39ba1da26439abd87897_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.417Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.677Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.18,
-    "views": 231,
+    "engagementRate": 1.15,
+    "views": 237,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 9.86,
-    "averageTimeWatched": 4.02,
-    "reach": 169
+    "totalTimeWatched": 10.1,
+    "averageTimeWatched": 4.01,
+    "reach": 174
    }
   },
   {
@@ -1116,13 +1301,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b19de13ac491f168131aa34_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 315,
-    "reach": 270,
+    "impressions": 333,
+    "reach": 286,
     "shares": 0,
     "clicks": 0
    }
@@ -1143,17 +1328,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b19e830319ff70f4c1a747e_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.405Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.658Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.47,
-    "views": 227,
+    "engagementRate": 0.46,
+    "views": 230,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 10.98,
-    "averageTimeWatched": 3.4,
-    "reach": 213
+    "totalTimeWatched": 11.04,
+    "averageTimeWatched": 3.36,
+    "reach": 218
    }
   },
   {
@@ -1172,13 +1357,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b186dd7a2bd9bd1b154caeb_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 337,
-    "reach": 306,
+    "impressions": 355,
+    "reach": 316,
     "shares": 0,
     "clicks": 0
    }
@@ -1199,17 +1384,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b1896a63825a738d2bb8e2a_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.427Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.709Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.68,
-    "views": 163,
+    "engagementRate": 0.65,
+    "views": 167,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 7.8,
-    "averageTimeWatched": 3.47,
-    "reach": 148
+    "totalTimeWatched": 7.93,
+    "averageTimeWatched": 3.42,
+    "reach": 153
    }
   },
   {
@@ -1278,13 +1463,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b176b08ff7db862676cde75_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 320,
-    "reach": 295,
+    "impressions": 337,
+    "reach": 309,
     "shares": 0,
     "clicks": 0
    }
@@ -1305,17 +1490,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b1896a63825a738d2bb8e35_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.409Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.670Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.69,
-    "views": 152,
+    "engagementRate": 1.68,
+    "views": 153,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 6.19,
-    "averageTimeWatched": 3.04,
-    "reach": 118
+    "totalTimeWatched": 6.2,
+    "averageTimeWatched": 3.03,
+    "reach": 119
    }
   },
   {
@@ -1384,13 +1569,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b1734a581c251fceaa5a414_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.69,
-    "impressions": 288,
-    "reach": 213,
+    "engagementRate": 0.66,
+    "impressions": 305,
+    "reach": 224,
     "shares": 0,
     "clicks": 1
    }
@@ -1411,17 +1596,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b17451c499147461d9c6604_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.399Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.734Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 2.44,
-    "views": 236,
+    "engagementRate": 2.37,
+    "views": 245,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 11.6,
-    "averageTimeWatched": 4.05,
-    "reach": 164
+    "totalTimeWatched": 12.08,
+    "averageTimeWatched": 4.1,
+    "reach": 169
    }
   },
   {
@@ -1490,17 +1675,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b17451c499147461d9c65e8_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.397Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.719Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 1.63,
-    "views": 333,
+    "engagementRate": 1.61,
+    "views": 335,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 19.73,
-    "averageTimeWatched": 4.74,
-    "reach": 246
+    "totalTimeWatched": 19.84,
+    "averageTimeWatched": 4.72,
+    "reach": 249
    }
   },
   {
@@ -1569,13 +1754,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b1639dd6c2c6b7dc8701002_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 177,
-    "reach": 162,
+    "impressions": 193,
+    "reach": 174,
     "shares": 0,
     "clicks": 0
    }
@@ -1596,17 +1781,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b17451c499147461d9c65ee_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.398Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.680Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.49,
-    "views": 157,
+    "engagementRate": 1.47,
+    "views": 158,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 6.8,
-    "averageTimeWatched": 3.09,
-    "reach": 134
+    "totalTimeWatched": 6.82,
+    "averageTimeWatched": 3.07,
+    "reach": 136
    }
   },
   {
@@ -1675,13 +1860,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b1350da056ad5cb146fb10a_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 368,
-    "reach": 324,
+    "impressions": 381,
+    "reach": 335,
     "shares": 0,
     "clicks": 0
    }
@@ -1702,17 +1887,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b135081c1dadf63c8e01ad1_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.437Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.710Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 1.8,
-    "views": 188,
+    "engagementRate": 1.78,
+    "views": 189,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 7.7,
-    "averageTimeWatched": 3.02,
-    "reach": 167
+    "totalTimeWatched": 7.72,
+    "averageTimeWatched": 3.01,
+    "reach": 169
    }
   },
   {
@@ -1731,7 +1916,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.835Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.566Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -1807,13 +1992,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b11f2f8a1ff35db6323d812_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 402,
-    "reach": 374,
+    "impressions": 411,
+    "reach": 380,
     "shares": 0,
     "clicks": 0
    }
@@ -1834,17 +2019,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b11fef436069f90f163d14b_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.426Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.700Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.34,
-    "views": 158,
+    "engagementRate": 1.32,
+    "views": 159,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 10.15,
-    "averageTimeWatched": 4.65,
-    "reach": 149
+    "totalTimeWatched": 10.16,
+    "averageTimeWatched": 4.62,
+    "reach": 151
    }
   },
   {
@@ -1964,13 +2149,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b10e8a6713cc0532dd19c43_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 362,
-    "reach": 337,
+    "impressions": 371,
+    "reach": 346,
     "shares": 0,
     "clicks": 0
    }
@@ -1991,17 +2176,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b11fef436069f90f163d142_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.393Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.672Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 2.66,
-    "views": 310,
+    "engagementRate": 2.69,
+    "views": 312,
     "shares": 3,
     "saves": 0,
-    "totalTimeWatched": 14.52,
-    "averageTimeWatched": 3.36,
-    "reach": 263
+    "totalTimeWatched": 14.56,
+    "averageTimeWatched": 3.35,
+    "reach": 260
    }
   },
   {
@@ -2020,13 +2205,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b109b47fac901c4a77b30f0_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.375Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 13.88,
-    "impressions": 807,
-    "reach": 433,
+    "engagementRate": 13.66,
+    "impressions": 820,
+    "reach": 441,
     "shares": 1,
     "clicks": 111
    }
@@ -2047,16 +2232,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b10ad6a4d743baaba255efb_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.389Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.681Z",
    "metrics": {
     "reactions": 7,
     "comments": 0,
-    "engagementRate": 3.8,
-    "views": 389,
+    "engagementRate": 3.78,
+    "views": 390,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "reach": 184
+    "reach": 185
    }
   },
   {
@@ -2075,7 +2260,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.582Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -2101,13 +2286,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0f3f0bc6abf87a2d1bd9bc_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
     "engagementRate": 0.2,
-    "impressions": 501,
-    "reach": 428,
+    "impressions": 509,
+    "reach": 435,
     "shares": 0,
     "clicks": 0
    }
@@ -2128,17 +2313,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0f5bdf8938f3f9d2f334c1_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.434Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.849Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.26,
-    "views": 192,
+    "engagementRate": 1.25,
+    "views": 193,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 9.59,
-    "averageTimeWatched": 3.94,
-    "reach": 159
+    "totalTimeWatched": 9.6,
+    "averageTimeWatched": 3.92,
+    "reach": 160
    }
   },
   {
@@ -2157,13 +2342,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0e555f19382128952a058d_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.442Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 2.23,
-    "impressions": 269,
-    "reach": 198,
+    "engagementRate": 2.16,
+    "impressions": 278,
+    "reach": 204,
     "shares": 0,
     "clicks": 4
    }
@@ -2184,7 +2369,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0f5bdf8938f3f9d2f3349c_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.431Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.678Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -2212,7 +2397,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b0f8fe8ed0307f7b8cfc99b_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.860Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -2291,13 +2476,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0df1a22f70b66a3d194069_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0.57,
-    "impressions": 353,
-    "reach": 306,
+    "engagementRate": 0.56,
+    "impressions": 358,
+    "reach": 310,
     "shares": 0,
     "clicks": 2
    }
@@ -2318,17 +2503,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0e0a564799d2db79c0ab2e_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.388Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.676Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 2.72,
-    "views": 158,
+    "engagementRate": 2.7,
+    "views": 159,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 8.99,
-    "averageTimeWatched": 3.77,
-    "reach": 147
+    "totalTimeWatched": 9,
+    "averageTimeWatched": 3.75,
+    "reach": 148
    }
   },
   {
@@ -2347,7 +2532,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.540Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -2373,13 +2558,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0cd815b328be30c362916b_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.81,
-    "impressions": 371,
-    "reach": 323,
+    "engagementRate": 0.8,
+    "impressions": 376,
+    "reach": 327,
     "shares": 0,
     "clicks": 1
    }
@@ -2400,17 +2585,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0e0a564799d2db79c0ab30_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.386Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.674Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 3.06,
-    "views": 279,
+    "engagementRate": 3.04,
+    "views": 280,
     "shares": 3,
     "saves": 0,
-    "totalTimeWatched": 14.41,
+    "totalTimeWatched": 14.44,
     "averageTimeWatched": 3.69,
-    "reach": 229
+    "reach": 230
    }
   },
   {
@@ -2478,13 +2663,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0913e82097b8b5e7e940e7_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 486,
-    "reach": 386,
+    "impressions": 491,
+    "reach": 391,
     "shares": 0,
     "clicks": 0
    }
@@ -2505,17 +2690,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0a15b8326af5eeabe8c4ec_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.428Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.695Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 2.2,
-    "views": 247,
+    "engagementRate": 2.19,
+    "views": 248,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 11.18,
-    "averageTimeWatched": 3.64,
-    "reach": 182
+    "totalTimeWatched": 11.19,
+    "averageTimeWatched": 3.63,
+    "reach": 183
    }
   },
   {
@@ -2534,15 +2719,15 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b08d7baf61bddf60568e737_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 2.16,
-    "impressions": 278,
-    "reach": 177,
+    "engagementRate": 2.43,
+    "impressions": 288,
+    "reach": 183,
     "shares": 0,
-    "clicks": 5
+    "clicks": 6
    }
   },
   {
@@ -2561,16 +2746,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0a15b8326af5eeabe8c4f9_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.415Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.856Z",
    "metrics": {
     "reactions": 16,
     "comments": 0,
-    "engagementRate": 5.09,
-    "views": 576,
+    "engagementRate": 5.04,
+    "views": 583,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "reach": 334
+    "reach": 337
    }
   },
   {
@@ -2608,7 +2793,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5c0ee2329f4d725060662",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.560Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -2634,13 +2819,13 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5c0ee2329f4d725060662",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0.39,
-    "impressions": 257,
-    "reach": 164,
+    "engagementRate": 0.38,
+    "impressions": 264,
+    "reach": 169,
     "shares": 0,
     "clicks": 1
    }
@@ -2661,7 +2846,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b07a6af7a9b03a372f646d4_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.870Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -2690,13 +2875,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b07555c02911f4542d22304_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 1.34,
-    "impressions": 224,
-    "reach": 135,
+    "engagementRate": 1.31,
+    "impressions": 229,
+    "reach": 139,
     "shares": 0,
     "clicks": 3
    }
@@ -2717,17 +2902,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0772a4fbeffee45237477a_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.387Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.671Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 1.27,
-    "views": 357,
+    "engagementRate": 1.26,
+    "views": 358,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 17.46,
-    "averageTimeWatched": 4.46,
-    "reach": 237
+    "totalTimeWatched": 17.52,
+    "averageTimeWatched": 4.45,
+    "reach": 238
    }
   },
   {
@@ -2746,7 +2931,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.553Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -2772,13 +2957,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b0636f90aaaf12abf09a309_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0.71,
-    "impressions": 422,
-    "reach": 386,
+    "engagementRate": 0.7,
+    "impressions": 426,
+    "reach": 390,
     "shares": 0,
     "clicks": 3
    }
@@ -2799,17 +2984,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0772a4fbeffee452374774_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.384Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.674Z",
    "metrics": {
     "reactions": 9,
     "comments": 0,
     "engagementRate": 2.76,
-    "views": 504,
+    "views": 506,
     "shares": 2,
     "saves": 1,
-    "totalTimeWatched": 102.76,
-    "averageTimeWatched": 14.14,
-    "reach": 434
+    "totalTimeWatched": 104.01,
+    "averageTimeWatched": 14.25,
+    "reach": 435
    }
   },
   {
@@ -2828,13 +3013,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b054dac572fb49ecb36c3a1_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0.82,
-    "impressions": 368,
-    "reach": 292,
+    "engagementRate": 0.81,
+    "impressions": 372,
+    "reach": 295,
     "shares": 0,
     "clicks": 3
    }
@@ -2855,16 +3040,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b0621196d018d9c12c09f90_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.420Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.706Z",
    "metrics": {
     "reactions": 8,
     "comments": 0,
     "engagementRate": 2.67,
-    "views": 424,
+    "views": 425,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 25.43,
-    "averageTimeWatched": 5.12,
+    "totalTimeWatched": 25.45,
+    "averageTimeWatched": 5.11,
     "reach": 300
    }
   },
@@ -2909,16 +3094,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b04cf90f574f22b278c780e_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.392Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.704Z",
    "metrics": {
     "reactions": 8,
     "comments": 0,
     "engagementRate": 2.72,
-    "views": 477,
+    "views": 478,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 24.21,
-    "averageTimeWatched": 4.75,
+    "totalTimeWatched": 24.25,
+    "averageTimeWatched": 4.74,
     "reach": 294
    }
   },
@@ -2938,13 +3123,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b04266dea1429f4363de505_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0.6,
-    "impressions": 336,
-    "reach": 307,
+    "engagementRate": 0.59,
+    "impressions": 339,
+    "reach": 310,
     "shares": 0,
     "clicks": 2
    }
@@ -2965,17 +3150,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b04cf90f574f22b278c7810_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.423Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.707Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 1.82,
-    "views": 234,
+    "engagementRate": 1.8,
+    "views": 235,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 13.92,
-    "averageTimeWatched": 4.12,
-    "reach": 220
+    "totalTimeWatched": 13.95,
+    "averageTimeWatched": 4.1,
+    "reach": 222
    }
   },
   {
@@ -3043,7 +3228,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6b03b20f20c5dcdaf1c27ff3_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.202Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.895Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -3091,7 +3276,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5c02ad7f5995ac8a8e837",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.576Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -3117,13 +3302,13 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5c02ad7f5995ac8a8e837",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 1.92,
-    "impressions": 208,
-    "reach": 135,
+    "engagementRate": 1.9,
+    "impressions": 211,
+    "reach": 138,
     "shares": 0,
     "clicks": 1
    }
@@ -3144,13 +3329,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6b03710a65ee06c42c9ff073_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 5.12,
-    "impressions": 254,
-    "reach": 144,
+    "engagementRate": 5.06,
+    "impressions": 257,
+    "reach": 147,
     "shares": 0,
     "clicks": 12
    }
@@ -3171,7 +3356,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b037e06cc56905ca721cdfd_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.435Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.701Z",
    "metrics": {
     "reactions": 12,
     "comments": 0,
@@ -3199,13 +3384,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6affc9dd8780e994fe5244c3_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.17,
-    "impressions": 257,
-    "reach": 218,
+    "engagementRate": 1.16,
+    "impressions": 259,
+    "reach": 220,
     "shares": 0,
     "clicks": 2
    }
@@ -3226,17 +3411,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b00daf39c52f248b0e368cd_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.421Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.715Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 1.72,
-    "views": 221,
+    "engagementRate": 1.71,
+    "views": 222,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 10.36,
-    "averageTimeWatched": 3.27,
-    "reach": 174
+    "totalTimeWatched": 10.38,
+    "averageTimeWatched": 3.26,
+    "reach": 175
    }
   },
   {
@@ -3280,13 +3465,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6aff8cc75b852ae54a8ba98d_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
     "engagementRate": 0.27,
-    "impressions": 364,
-    "reach": 324,
+    "impressions": 367,
+    "reach": 327,
     "shares": 0,
     "clicks": 0
    }
@@ -3307,17 +3492,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6b00daf39c52f248b0e368eb_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.396Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.744Z",
    "metrics": {
     "reactions": 8,
     "comments": 0,
-    "engagementRate": 3.48,
-    "views": 302,
+    "engagementRate": 3.46,
+    "views": 303,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 21.65,
-    "averageTimeWatched": 5.32,
-    "reach": 230
+    "totalTimeWatched": 21.66,
+    "averageTimeWatched": 5.31,
+    "reach": 231
    }
   },
   {
@@ -3361,7 +3546,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6affbd71ae2adc1a794e4e90_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.202Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.859Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -3390,13 +3575,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6aff672b5b83ae76b678ae7d_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
-    "engagementRate": 2.46,
-    "impressions": 244,
-    "reach": 162,
+    "engagementRate": 2.43,
+    "impressions": 247,
+    "reach": 164,
     "shares": 0,
     "clicks": 3
    }
@@ -3417,7 +3602,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6aff896996bc7348600dfdef_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.407Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.750Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -3445,7 +3630,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6affbd71ae2adc1a794e4ea2_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.202Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.904Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3473,13 +3658,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6afe4b95e98aa286ac2aeada_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0.51,
-    "impressions": 390,
-    "reach": 276,
+    "impressions": 393,
+    "reach": 278,
     "shares": 0,
     "clicks": 2
    }
@@ -3500,17 +3685,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6aff896996bc7348600dfe13_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.404Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.879Z",
    "metrics": {
     "reactions": 6,
     "comments": 0,
-    "engagementRate": 4.11,
-    "views": 256,
+    "engagementRate": 4.05,
+    "views": 260,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 13.53,
-    "averageTimeWatched": 5.01,
-    "reach": 146
+    "totalTimeWatched": 13.75,
+    "averageTimeWatched": 5.03,
+    "reach": 148
    }
   },
   {
@@ -3548,7 +3733,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bf76f5ab488896ca237a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.836Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.557Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -3574,13 +3759,13 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bf76f5ab488896ca237a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 125,
-    "reach": 88,
+    "impressions": 127,
+    "reach": 90,
     "shares": 0,
     "clicks": 0
    }
@@ -3601,13 +3786,13 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67997c68a31978b79c616ae4/6afe32ea50766f3c8bdb3ee9_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T22:30:04.443Z",
+   "metricsUpdatedAt": "2026-12-18T21:30:20.376Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
     "engagementRate": 0.29,
-    "impressions": 344,
-    "reach": 286,
+    "impressions": 345,
+    "reach": 287,
     "shares": 0,
     "clicks": 0
    }
@@ -3628,17 +3813,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6afe358af5a18262cc7d91c5_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.429Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.738Z",
    "metrics": {
     "reactions": 13,
     "comments": 2,
-    "engagementRate": 4.41,
-    "views": 548,
+    "engagementRate": 4.39,
+    "views": 549,
     "shares": 3,
     "saves": 1,
-    "totalTimeWatched": 41.34,
-    "averageTimeWatched": 5.75,
-    "reach": 431
+    "totalTimeWatched": 41.36,
+    "averageTimeWatched": 5.74,
+    "reach": 433
    }
   },
   {
@@ -3657,7 +3842,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6afe6be8d3a1d3c17f8035c3_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-18T00:52:54.202Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.884Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -3686,7 +3871,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:59:11.835Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.544Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3761,7 +3946,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6afd1a5d66d289c645ff9e96_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.191Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.853Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -3816,17 +4001,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6afce654a2ebd6783a7a5d08_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.419Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.697Z",
    "metrics": {
     "reactions": 11,
     "comments": 0,
-    "engagementRate": 3.58,
-    "views": 697,
+    "engagementRate": 3.57,
+    "views": 702,
     "shares": 4,
     "saves": 0,
-    "totalTimeWatched": 38.82,
-    "averageTimeWatched": 5.31,
-    "reach": 419
+    "totalTimeWatched": 39.11,
+    "averageTimeWatched": 5.32,
+    "reach": 420
    }
   },
   {
@@ -3845,7 +4030,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6afd1a5d66d289c645ff9eaa_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.238Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.906Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -3893,7 +4078,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bea9892911ef68f0b2d3",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.305Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.593Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -3971,7 +4156,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6afbc8d3178975f78145fd06_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.175Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.862Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -4000,7 +4185,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6afa774b5c85fa0a390d033c_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.169Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.881Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -4056,16 +4241,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6afa433faf8625b04602b1a9_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.411Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.687Z",
    "metrics": {
     "reactions": 5,
     "comments": 0,
     "engagementRate": 2.28,
-    "views": 352,
+    "views": 353,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 22.98,
-    "averageTimeWatched": 4.89,
+    "totalTimeWatched": 23,
+    "averageTimeWatched": 4.88,
     "reach": 263
    }
   },
@@ -4304,7 +4489,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bdc19a83b21d6399d9de",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.353Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.549Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -4357,7 +4542,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bc739a83b21d6399d22b",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.472Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.589Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -4410,16 +4595,16 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5bc739a83b21d6399d22b",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.391Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.705Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.86,
-    "views": 185,
+    "engagementRate": 0.85,
+    "views": 186,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "reach": 116
+    "reach": 117
    }
   },
   {
@@ -4438,7 +4623,7 @@
    "thumb": "https://storage.googleapis.com/mini-monstars-au.appspot.com/content/20261026-202509-more-than-movement-ep-9/carousels/20261026-202509-more-than-movement-ep-9-c08/slide-01.png",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.413Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.797Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -4518,7 +4703,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6af5311f2aa66eb52353c4d7_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.170Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.890Z",
    "metrics": {
     "reactions": 10,
     "comments": 0,
@@ -4574,17 +4759,17 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6af64ea15c6c5ae925cb5bf3_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.412Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.702Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.14,
-    "views": 298,
+    "engagementRate": 1.12,
+    "views": 300,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 24.16,
-    "averageTimeWatched": 5.78,
-    "reach": 264
+    "totalTimeWatched": 24.18,
+    "averageTimeWatched": 5.74,
+    "reach": 267
    }
   },
   {
@@ -4603,17 +4788,17 @@
    "thumb": "https://images.buffer.com/thumbnail/u4UwIsgcI0VSA-Wgscoa0xUFQU7mS9uYqrwV1sm8noc?url=https%3A%2F%2Fstorage.googleapis.com%2Fmini-monstars-au.appspot.com%2Fcontent%2F20261026-202509-more-than-movement-ep-9%2Fclips%2F20261026-202509-more-than-movement-ep-9-c03.mp4&offset=1000",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.432Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.798Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.69,
-    "views": 186,
+    "engagementRate": 0.68,
+    "views": 188,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 24.7,
-    "averageTimeWatched": 9.81,
-    "reach": 145
+    "totalTimeWatched": 24.82,
+    "averageTimeWatched": 9.73,
+    "reach": 147
    }
   },
   {
@@ -4708,16 +4893,16 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/67903bd2a31978b79c3f7cb5/6af41667c2201767296b66de_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T23:47:12.436Z",
+   "metricsUpdatedAt": "2026-12-18T23:47:22.902Z",
    "metrics": {
     "reactions": 9,
     "comments": 2,
-    "engagementRate": 6.04,
-    "views": 373,
+    "engagementRate": 6.01,
+    "views": 374,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "reach": 182
+    "reach": 183
    }
   },
   {
@@ -4818,7 +5003,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5b9f7883339f3b841af3a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.313Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.569Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -4975,7 +5160,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.342Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.571Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -5054,7 +5239,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6af28e0daf09885e9785559b_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.189Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.867Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -5218,7 +5403,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5b96f892911ef68f09632",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.307Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.567Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -5297,7 +5482,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6aefeafc42561c799d715327_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.221Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.886Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -5326,7 +5511,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6aebfddd8735fffb87a18cea",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.208Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.866Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -5404,7 +5589,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6aee996e0be0c578c08cb92e_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.195Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.901Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -5458,7 +5643,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6aebfd35bde88db3539f801f",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.229Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.902Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -5539,7 +5724,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6aed47e4680b587cc9aaf026_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.192Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.863Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -5593,7 +5778,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6aebfb7260dd70d21098c543",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.235Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.931Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -5645,7 +5830,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5b8e9f9e15e0973e73f4a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.356Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.546Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -5809,7 +5994,7 @@
    "thumb": "https://storage.googleapis.com/mini-monstars-au.appspot.com/content/20261026-202509-more-than-movement-ep-9/carousels/20261026-202509-more-than-movement-ep-9-c02/slide-01.png",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.334Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.584Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -6167,7 +6352,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5b83f9a83b21d6399baa9",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.337Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.597Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -6430,7 +6615,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ae801bd08cad19162182a4d_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.198Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.869Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -6487,7 +6672,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad5b79d892911ef68f08bec",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.357Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.601Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -6540,7 +6725,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ae287d74206ae2724dca67a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.186Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.877Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -6595,7 +6780,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ae55ea93ee03e15a10e85b2_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.172Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.911Z",
    "metrics": {
     "reactions": 5,
     "comments": 1,
@@ -6677,7 +6862,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ae285e748f0bfcd45af1a17",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.227Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.894Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -6732,7 +6917,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ae2d7185792806508f29a77",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.185Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.873Z",
    "metrics": {
     "reactions": 2,
     "comments": 1,
@@ -6787,7 +6972,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ae55ea93ee03e15a10e85b8_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.204Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.879Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -6973,7 +7158,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ae2d5bf73fd3f959fb77232",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.196Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.874Z",
    "metrics": {
     "reactions": 0,
     "comments": 1,
@@ -7128,7 +7313,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ae2da3cd529bcdd1bce6b7f_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.206Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.871Z",
    "metrics": {
     "reactions": 8,
     "comments": 1,
@@ -7181,7 +7366,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad6fb0dea8f270c6c832a2d",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.223Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.908Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -7236,7 +7421,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ae2bb9661abe09f7f457e9f_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.216Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.865Z",
    "metrics": {
     "reactions": 5,
     "comments": 0,
@@ -7265,7 +7450,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ae284ac9dbabf6a5294171a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.213Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.932Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -7320,7 +7505,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.301Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.551Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -7557,7 +7742,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad6fa3c9476d79c2dfc4098",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.214Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.851Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -7718,7 +7903,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.340Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.548Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -7936,7 +8121,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad6f87bea8f270c6c831ef2",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.244Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.876Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -7991,7 +8176,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad6f70a5636f989c036ba37",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.201Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.952Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -8095,7 +8280,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6adc23e2559422c77fd14273_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.219Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.910Z",
    "metrics": {
     "reactions": 5,
     "comments": 0,
@@ -8414,7 +8599,7 @@
    "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6790322299197b9b6809ecd3/6a6838cc4b2d03035f54093e/6ad980cfab438661e6ac1ea6_thumbnail.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.178Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.953Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -8443,7 +8628,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ad6f4dd5636f989c036b189",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T03:29:08.241Z",
+   "metricsUpdatedAt": "2026-12-19T03:29:29.955Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -8523,7 +8708,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.390Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.555Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -8922,7 +9107,7 @@
    "thumb": "https://i.ytimg.com/vi/LLUKrwNPwKE/hqdefault.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-11-18T01:11:43.453Z",
+   "metricsUpdatedAt": "2026-12-18T14:54:05.981Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -9030,7 +9215,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.339Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.580Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -9114,12 +9299,12 @@
    "thumb": "https://i.ytimg.com/vi/Lych0E9rGbQ/hqdefault.jpg",
    "author": null,
    "tags": [],
-   "metricsUpdatedAt": "2026-11-18T01:11:43.453Z",
+   "metricsUpdatedAt": "2026-12-18T14:54:05.981Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
     "engagementRate": 0.34,
-    "views": 1163
+    "views": 1168
    }
   },
   {
@@ -9251,7 +9436,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.467Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.653Z",
    "metrics": {
     "reactions": 0,
     "comments": 1,
@@ -9781,7 +9966,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.469Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.587Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -10245,7 +10430,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ac70e1af8576927aced458f",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.344Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.643Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -10646,7 +10831,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6abf2e765f425eb1fd2d99e2",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.380Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.564Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -11420,7 +11605,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.328Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.599Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -11816,7 +12001,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.352Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.595Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -12222,7 +12407,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.358Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.542Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -12485,7 +12670,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ab0bf25e685ab1a1d97f97b",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.386Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.608Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -12786,7 +12971,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ab0bba4046b117f700678c1",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.333Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.688Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -13080,7 +13265,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ab0bdafaf9164a40aeb306a",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.330Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.559Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -13241,7 +13426,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.387Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.591Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -13502,7 +13687,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/6790322299197b9b6809ecd3/6ab0b94caf9164a40aeb256d",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.367Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.641Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -14944,7 +15129,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.303Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.631Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -15424,7 +15609,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.310Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.603Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -15588,7 +15773,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.343Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.684Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -15856,7 +16041,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.345Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.606Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -15935,7 +16120,7 @@
    "thumb": "https://buffer-media-uploads.s3.amazonaws.com/67903222a47cb1ac5b0c97f9/6a9fa995358f707d0109eb33/0ca2fdca28d2f8ce194d610d2b35a701.original.png",
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.384Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.605Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -16307,7 +16492,7 @@
    "thumb": null,
    "author": "info",
    "tags": [],
-   "metricsUpdatedAt": "2026-12-17T02:46:14.401Z",
+   "metricsUpdatedAt": "2026-12-19T02:51:01.562Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
