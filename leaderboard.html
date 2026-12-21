@@ -6682,6 +6682,8 @@ document.addEventListener('DOMContentLoaded', function(){
 .cc-snip{font-size:13px;color:var(--slate);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .cc-pill{font-family:var(--font);font-size:11px;font-weight:700;color:#fff;border-radius:40px;padding:4px 11px;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,0.18);}
 .cc-du{font-size:10px;font-weight:700;color:#fff;background:var(--slate);border-radius:40px;padding:2px 8px;margin-left:6px;vertical-align:middle;}
+.cc-contact{font-size:13px;color:var(--ink);font-weight:700;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.cc-fbflag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#FF9933;border-radius:30px;padding:2px 8px;margin-top:4px;white-space:nowrap;}
 .cc-detail{padding:0 16px 16px;border-top:1px dashed rgba(0,0,0,0.12);display:none;cursor:default;}
 .cc-row.open .cc-detail{display:block;}
 .cc-grid{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:14px 0 4px;font-size:14px;align-items:baseline;}
@@ -7408,6 +7410,8 @@ function ccPasses(c){
   // call list. Gated on "all" so the double_up chip itself still shows them (that branch
   // falls through to the ccKey match below, which returns "double_up" for these).
   else if(ccFilter==="all"){ if(c.doubleUp) return false; }
+  // Facebook Leads: a SOURCE filter (all statuses, double-ups included), separate from the status chips.
+  else if(ccFilter==="fb_lead"){ if(!c || c.source!=="facebook-lead") return false; }
   else if(ccKey(c)!==ccFilter) return false;
   const q=ccEl("cc-q").value.trim().toLowerCase();
   if(!q) return true;
@@ -7417,6 +7421,10 @@ function ccPasses(c){
 function ccRenderChips(){
   const counts={}; ccCENTRES.forEach(c=>{const k=ccKey(c);counts[k]=(counts[k]||0)+1;});
   let html=`<div class="cc-chip ${ccFilter==="all"?"active":""}" data-f="all"><span>All</span><span class="n">${ccCENTRES.length}</span></div>`;
+  // Facebook Leads chip: ALWAYS shown (even at 0) so reps can find it before the first lead lands.
+  try{ const nfb=ccCENTRES.filter(c=>c && c.source==="facebook-lead").length;
+    html+=`<div class="cc-chip ${ccFilter==="fb_lead"?"active":""}" data-f="fb_lead"><span class="cc-dot" style="background:#1877F2"></span><span>&#128227; Facebook Leads</span><span class="n">${nfb}</span></div>`;
+  }catch(err){ console.error("[calllist] fb chip failed", err); }
   Object.keys(ccSTATUS).forEach(k=>{ if(!counts[k])return; const s=ccSTATUS[k];
     html+=`<div class="cc-chip ${ccFilter===k?"active":""}" data-f="${k}"><span class="cc-dot" style="background:${s.bar}"></span><span>${s.label}</span><span class="n">${counts[k]}</span></div>`; });
   ccEl("cc-chips").innerHTML=html;
@@ -7431,7 +7439,7 @@ function ccRow(c){
       <div class="cc-num">${crmEsc(c.num)}</div>
       <div class="cc-main">
         <div class="cc-name">${crmEsc(c.name)}${c.doubleUp?`<span class="cc-du">DOUBLE UP</span>`:""}</div>
-        <div class="cc-meta">${crmEsc(c.state||"—")} · ${crmEsc(c.phone||"no phone")}</div>
+        <div class="cc-meta">${crmEsc(c.state||"—")} · ${crmEsc(c.phone||"no phone")}</div>${ccFbLines(c)}
         <div class="cc-snip">${crmEsc(snip)}</div>
         ${c.callbackDate?`<div class="cc-cbtag ${ccIsDueCallback(c)?"due":""}">&#128197; callback ${crmEsc(ccDateAU(c.callbackDate))}</div>`:""}
       </div>
@@ -7439,6 +7447,20 @@ function ccRow(c){
     </div>
     <div class="cc-detail">${ccDetail(c)}</div>
   </div>`;
+}
+// Facebook-lead extras under the centre name: contact line (only when the doc HAS contactName/contactMobile)
+// + a find/verify-number marker for leadFlag. Never throws: on any error the row renders without them.
+function ccFbLines(c){
+  try{
+    if(!c || c.source!=="facebook-lead") return "";
+    let out="";
+    const str=v=>(typeof v==="string"||typeof v==="number")?String(v).trim():"";   // ignore non-text values
+    const nm=str(c.contactName), mb=str(c.contactMobile);
+    if(nm||mb) out+=`<div class="cc-contact">&#128100; ${crmEsc(nm||"—")}${mb?` · ${crmEsc(mb)}`:""}</div>`;
+    if(c.leadFlag==="needs_phone")  out+=`<div class="cc-fbflag">&#128222; find number</div>`;
+    else if(c.leadFlag==="verify_phone") out+=`<div class="cc-fbflag">&#128222; verify number</div>`;
+    return out;
+  }catch(err){ console.error("[calllist] fb lines failed", err); return ""; }
 }
 function ccDetail(c){
   const rows=[
@@ -7896,10 +7918,11 @@ async function ccDeleteCentre(num){
 function ccRenderList(){
   let items=ccCENTRES.filter(ccPasses);
   if(ccFilter==="callbacks") items=items.slice().sort((a,b)=>String(a.callbackDate||"").localeCompare(String(b.callbackDate||"")));  // most overdue first
+  if(ccFilter==="fb_lead") items=items.slice().sort((a,b)=>(Number(b.num)||0)-(Number(a.num)||0));  // newest first (num = max+1 at creation)
   ccEl("cc-count").textContent=`${items.length} of ${ccCENTRES.length} centres`;
   const cbBtn=ccEl("cc-cbfilter");
   if(cbBtn){ const due=ccCENTRES.filter(ccIsDueCallback).length; const cnt=ccEl("cc-cbcount"); if(cnt) cnt.textContent=due; cbBtn.classList.toggle("active", ccFilter==="callbacks"); cbBtn.classList.toggle("has-due", due>0); }
-  ccEl("cc-list").innerHTML=items.length?items.map(ccRow).join(""):(ccCENTRES.length?`<div class="cc-empty">${ccFilter==="callbacks"?"No callbacks due or overdue.":"No centres match."}</div>`:`<div class="cc-empty">No centres yet — nothing has been allocated to this rep.</div>`);
+  ccEl("cc-list").innerHTML=items.length?items.map(ccRow).join(""):(ccFilter==="fb_lead"?`<div class="cc-empty">No Facebook leads yet.</div>`:ccCENTRES.length?`<div class="cc-empty">${ccFilter==="callbacks"?"No callbacks due or overdue.":"No centres match."}</div>`:`<div class="cc-empty">No centres yet — nothing has been allocated to this rep.</div>`);
   ccEl("cc-list").querySelectorAll("[data-toggle]").forEach(el=> el.addEventListener("click",()=>{ const num=el.dataset.toggle; const row=document.getElementById("cc-row-"+num); if(!row) return; row.classList.toggle("open"); if(row.classList.contains("open")) ccLoadOfferSessions(num); }));
 }
 // ---- callbacks-on-a-day popup (display-only; reuses ccRow + the detail-overlay modal) ----
